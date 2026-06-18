@@ -1,0 +1,86 @@
+
+
+@media only screen and (max-width:998px){
+    .navbar-links{
+        display: none !important;
+    }
+    .landing-container{
+        height: 130vh !important;
+    }
+    .landing-container-column{
+        flex-direction: column-reverse ;
+    }
+    .landing-box{
+        padding-top: 0px;
+    }
+    .landing-title{
+        text-align: center;
+    }
+    .landing-title h1{
+        font-size: 26px;
+    }
+    .landing-bottom{
+        flex-direction: column;
+        margin-top: 2px;
+    }
+    .img-landing-header{
+        width: 90%;
+    }
+    .img-landing{
+        padding-left: 0px;
+    }
+    .landing-bottom-btn{
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .navbar-btn-check{
+        width: 295px;
+        display: flex;
+        justify-content: center;
+        margin-left: 0px;
+        border-radius: 0px 0px 8px 8px ;
+    }
+    .landing-input{
+        border-radius: 8px 0px 0px 0px ;
+    }
+    .landing-select{
+        border-radius: 0px 8px 0px 0px ;
+    }
+    .start-option{
+        flex-direction: column;
+        gap: 10px;
+    }
+    .option-left{
+        width: 75%;
+        margin: 0px ;
+    }
+    .option-right{
+        width: 75%;
+        margin: 0px ;
+    }
+    .join-option{
+        flex-direction: column;
+    }
+    .type-option{
+        flex-wrap: wrap;
+    }
+    .option-sensitivity{
+        width: 240px;
+}
+@media only screen and (max-width:768px){
+
+}
+@media only screen and (max-width:540px){
+
+}
+@media only screen and (max-width:480px){
+
+}
+@media only screen and (max-width:420px){
+
+}
+@media only screen and (max-width:380px){
+
+}

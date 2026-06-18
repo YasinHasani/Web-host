@@ -1,0 +1,488 @@
+@font-face {
+    font-family: 'Nunito';
+    src: url('./../fonts/Nunito-Regular.ttf');
+}
+@font-face {
+    font-family: 'Roboto';
+    src: url('./../fonts/Roboto-Regular.ttf');
+}
+@font-face{
+    font-family: 'Bold';
+    src: url('./../fonts/Nunito-Bold.ttf') ;
+}
+body{
+    min-height: 100vh;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+/* ------------START LANDING SECTION----------- */
+.landing-container{
+    background-image: url(./../images/headerBg.png);
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 100px;
+}
+.landing-container-column{
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+.navbar-container{
+    background-color: #424D83;
+    border-radius: 0px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items:center;
+    height: 40px;
+    padding-top: 45px;
+    padding-left: 5px;
+    padding-right: 10px;
+}
+.navbar-left{
+    width: 40%;
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    align-items: center;
+}
+.navbar-left img{
+    padding-left: 10px;
+}
+.navbar-right{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: right;
+    font-size: 15px;
+}
+.navbar-links{
+    display: flex;
+    gap: 50px;
+}
+.navbar-links a{
+    text-decoration: none;
+    color: white;
+    font-family:'Nunito';
+}
+.navbar-login{
+    padding: 5px 20px;
+}
+.navbar-login button{
+    background-color: #ffffff;
+    font-family:'Nunito';
+    border: none;
+    border-radius: 5px;
+    color: #424D83;
+    padding: 5px 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.7s ease;
+}
+.navbar-login button:hover{
+    background-color: rgb(196, 196, 196);
+    font-size: 10px;
+}
+.navbar-login button a{
+    text-decoration: none;
+    color: #95A5FC;
+    font-family: 'Nunito';
+    padding: 5px;
+    font-size: 15px;
+}
+.navbar-login button{
+    margin-left: 30px;
+    height: 40px;
+}
+.landing-box{
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items:start;
+    padding-left: 20px;
+    padding-top: 60px;
+    font-family: 'Nunito';
+    color: white;
+    padding-bottom: 50px;
+    width: 60%;
+}
+.landing-bottom{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: left;
+    width: 100%;
+}
+.landing-input{
+    background-color: #394170;
+    border: 1px #394170 solid;
+    border-radius:8px 0 0 8px;
+    height: 45px;
+    color: white;
+    padding-right: 30px;
+    padding-left: 20px;
+    width:100%;
+}
+.landing-input::placeholder{
+    color: white;
+    font-size: 15px;
+}
+.landing-select{
+    background-color: #394170;
+    border: 1px #394170 solid;
+    border-radius:0 8px 8px 0;
+    height: 45px;
+    color: white;
+}
+.navbar-btn-check{
+    background-color:#2B4BD4;
+    font-family: 'Nunito';
+    border: none;
+    border-radius: 5px;
+    color: #ffffff;
+    padding: 5px 8px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.7s ease;
+    margin-left: 30px;
+    padding: 11px 12px;
+    display: flex;
+    align-items: center;
+}
+.navbar-btn-check:hover{
+    background-color:#5871ff;
+    font-size: 15px;
+}
+.img-landing-header{
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    width:70%;
+}
+.img-landing{
+    width: 100%;
+    padding-left: 50px;
+}
+.landing-title{
+    font-family: 'Bold';
+}
+.landing-title h1{
+    font-size: 40px;
+}
+.landing-title p{
+    font-size: 25px;
+    font-family: 'Nunito';
+    color: #D5D8E4;
+}
+.landing-bottom-inputs{
+    display: flex;
+    gap: 2px;
+}
+.landing-bottom{
+    display: flex;
+    margin-top: 20px;
+}
+.landing-input::placeholder{
+    color: white;
+}
+/* ------------END LANDING SECTION------------ */
+/* ------------START join SECTION------------ */
+.join-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #FFFFFF;
+    color : rgb(3, 0, 41)
+}
+.join-text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-top: 20px;
+    font-family: 'Bold';
+    color: rgb(3, 0, 41);
+    padding-top: 30px;
+}
+.join-option{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px;
+}
+.join-option-left{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: space-around;
+    gap: 10px;
+    padding-right: 50px;
+    font-family: 'Bold';
+    padding-left: 15px;
+    padding-top: 20px;
+}
+.join-left-three{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+.join-left-three{
+    padding-bottom: 30px;
+}
+.join-text-left h3{
+    font-size: 20px;
+}
+.join-text-left p{
+    font-family: 'Nunito';
+    font-size: 16px;
+}
+.join-option-img{
+    width: 80%;
+    padding-bottom: 40px;
+}
+.join-img-right{
+    width: 100%;
+    padding-left: 50px;
+}
+/* ------------END join SECTION------------ */
+/* ------------START start SECTION------------ */
+.start-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #f2f2fc;
+    color : white;
+    padding-bottom: 10px;
+}
+.start-text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    font-family: 'Bold';
+    color: black;
+    padding-top: 50px;
+}
+.start-text h3{
+    text-align: center;
+}
+.start-option{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+}
+.option-left{
+    background-color: #94A5FF;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    font-family: 'Bold';
+    padding: 15px;
+    height: 350px;
+    border-radius: 5px;
+    margin: 0px 10px;
+}
+.start-img-left{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+.img-racket-div{
+    padding: 10px 20px;
+    background-color: #424D83;
+    border-radius: 10px;
+}
+.start-text-left{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+.start-text-left h2{
+    font-size: 25px;
+}
+.start-text-left h4{
+    font-size: 15px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+.start-button{
+    display: flex;
+    flex-direction: row;
+    align-items: end;
+    justify-content: end;
+    width: 100%;
+}
+.start-button button{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    background-color: #FFFFFF;
+    border-radius: 5px;
+    border: none;
+    color: #A3B6E7;
+    padding: 10px 15px;
+}
+.option-right{
+    background-color: #424D83;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    font-family: 'Bold';
+    padding: 15px;
+    height: 350px;
+    border-radius: 5px;
+    margin: 0px 10px;
+    
+}
+.start-img-right{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    
+}
+.img-calendar-div{
+    padding: 15px 15px;
+    background-color: #94A5FF;
+    border-radius: 10px;
+}
+.img-calendar-friend{
+    width: 200px;
+}
+.start-text-right{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+.start-text-right h2{
+    font-size: 25px;
+}
+.start-text-right h4{
+    font-size: 15px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+/* ---------END start SECTION--------- */
+/* ------------START type SECTION------------ */
+.type-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #ffffff;
+    color : rgb(1, 0, 58);
+    padding: 0px 15px;
+    margin-bottom: 150px;
+}
+.type-text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Bold';
+    color: rgb(1, 0, 58);
+    padding:70px 0px;
+}
+.type-text h3{
+    color:#585858;
+}
+.type-option{
+    display: flex;
+    align-items: start;
+    justify-content: space-around;
+    gap: 30px;
+}
+.option-sensitivity{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid #DADADA;
+    border-radius: 5px;
+    font-family: 'Nunito';
+    height: 430px;
+    width: 25%;
+    overflow-y: hidden;
+    transition: all 0.5s ease;
+}
+.option-sensitivity:hover{
+    height: 527px;
+}
+.sensitivity-img{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    border-bottom: 1px solid #DADADA;
+    padding: 45px 35px;
+    gap: 15px;
+    height: 300px;
+}
+.sensitivity-img img{
+    padding: 10px;
+}
+.sensitivity-img h2{
+    font-family: 'Bold';
+    font-size: 19px;
+    text-align: center;
+}
+.sensitivity-img p{
+    text-align: center;
+}
+.VIP-img-type{
+    width: 90px;
+}
+.sensitivity-p{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    padding: 20px;
+    padding-bottom: 40px;
+}
+.sensitivity-p div{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.sensitivity-p div p{
+    padding-top: 15px;
+}
+.text-sensitivity{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-family: 'Bold';
+    color: white;
+    background-color: #424D83;
+    border-radius: 5px;
+    border: none;
+    padding: 10px 10px;
+    margin-top: 30px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: all 0.5s ease;
+}
+.text-sensitivity:hover{
+    background-color: #93A5FF;
+}
+/* ------------END type SECTION------------ */
